@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Do you still love me?</title>
+
+  <style>
+    @font-face {
+      font-family: 'mc';
+      src: url('./Minecraft.ttf');
+    }
+
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: pink;
+      font-family: 'mc', Arial;
+      flex-direction: column;
+    }
+
+    h1 {
+      font-size: 40px;
+      margin-bottom: 40px;
+      color: white;
+      text-shadow: 2px 2px 5px black;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 20px;
+    }
+
+    button {
+      padding: 15px 35px;
+      font-size: 20px;
+      border: none;
+      cursor: pointer;
+      border-radius: 50px;
+      font-family: 'mc';
+      transition: all 0.3s ease;
+    }
+
+    #yes {
+      background: #ff69b4;
+      color: white;
+    }
+
+    #yes:hover {
+      transform: scale(1.1);
+    }
+
+    #no {
+      background: #ff85c1;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Do you still love me? 💗</h1>
+
+  <div class="buttons">
+    <button id="yes" onclick="goYes()">Yes 💖</button>
+    <button id="no" onclick="shrinkNo()">No 💔</button>
+  </div>
+
+  <script>
+    let size = 1;
+
+    function shrinkNo() {
+      size -= 0.2;
+      if (size < 0.2) size = 0.2;
+      document.getElementById("no").style.transform = `scale(${size})`;
+    }
+
+    function goYes() {
+      window.location.href = "page2.html";
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>😏</title>
+
+  <style>
+    @font-face {
+      font-family: 'mc';
+      src: url('./Minecraft.ttf');
+    }
+
+    body {
+      margin: 0;
+      height: 100vh;
+      background: pink;
+      font-family: 'mc', Arial;
+
+      display: flex;
+      flex-direction: column;
+      justify-content: center; /* center everything */
+      align-items: center;
+      gap: 40px; /* space between text & image */
+    }
+
+    .text {
+      font-size: 40px;
+      color: white;
+      text-align: center;
+      text-shadow: 3px 3px 10px black;
+    }
+
+    .image img {
+      width: 400px; /* 👈 bigger image */
+      max-width: 90%; /* responsive */
+      border-radius: 0; /* ❌ removed rounded border */
+      box-shadow: none; /* ❌ removed shadow */
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="text">
+    I knew it! 😏<br>
+    you are obsessed with me 💗
+  </div>
+
+  <div class="image">
+    <img src="yourimage.png" alt="image">
+  </div>
+
+</body>
+</html>
